@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Electricity</title>
+    <style>
+        body { 
+            font-family: 'Segoe UI', Arial, sans-serif; 
+            background: linear-gradient(135deg, #eef2f3 0%, #8e9eab 100%);
+            display: flex; 
+            justify-content: center; 
+            align-items: center; 
+            height: 100vh; 
+            margin: 0; 
+        }
+
+        .dashboard-card { 
+            background: #ffffff; 
+            width: 90%; 
+            max-width: 400px; 
+            padding: 40px 25px; 
+            border-radius: 24px; 
+            box-shadow: 0 15px 35px rgba(0,0,0,0.15); 
+            text-align: center; 
+        }
+
+        h1 { 
+            color: #2c3e50; 
+            font-size: 24px; 
+            margin-bottom: 30px; 
+            border-bottom: 3px solid #3498db; 
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+
+        .btn { 
+            display: block; 
+            text-decoration: none; 
+            color: white; 
+            padding: 18px; 
+            margin-bottom: 15px; 
+            border-radius: 12px; 
+            font-size: 18px; 
+            font-weight: 600; 
+            transition: transform 0.2s, box-shadow 0.2s; 
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1); 
+        }
+
+        .btn-entry { 
+            background-color: #673ab7; 
+        }
+
+        .btn-view { 
+            background-color: #27ae60; 
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+        }
+
+        .btn:active { 
+            transform: scale(0.98); 
+        }
+
+        .footer { 
+            margin-top: 25px; 
+            color: #7f8c8d; 
+            font-size: 13px; 
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="dashboard-card">
+        <h1>Electricity</h1>
+        
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSfB7kNVIGzoqCmfCac_L1uHgnZf5PRPz66O_jP5LH_E-Y_lFw/viewform"
+           target="_blank" class="btn btn-entry">
+            📝 Enter Reading
+        </a>
+        
+        <a href="https://docs.google.com/spreadsheets/d/1sUnK-L_WlOE8VfzWbsd2-4H6CVs7Qd5SNQyAJfuavxM/preview"
+           target="_blank" class="btn btn-view">
+            📊 View E Bill
+        </a>
+
+        <div class="footer">
+            made by A.Boro
+        </div>
+    </div>
+
+</body>
+</html>
